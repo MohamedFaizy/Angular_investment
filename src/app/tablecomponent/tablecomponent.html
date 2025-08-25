@@ -1,0 +1,29 @@
+@if(!results){
+<p >tablecomponent works! and enter value </p>}
+@else{
+<table>
+    <thead>
+        <tr>
+            <th>
+                year
+            </th>
+            <th>investement value</th>
+            <th> intrest</th>
+            <th>tot intrest</th>
+            <th>investement captial</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (result of results; track result.year) {
+        <tr>
+            <td>{{result.year}}</td>
+              <td>{{result.interest|currency:"USD"}}</td>
+                <td>{{result.totalAmountInvested|currency:"USD"}}</td>
+                  <td>{{result.totalInterest|currency:"USD"}}</td>
+                    <td>{{result.valueEndOfYear|currency:"USD"}}</td>
+        </tr>
+        }
+    </tbody>
+</table>
+
+}

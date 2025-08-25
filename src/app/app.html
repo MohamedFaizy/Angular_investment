@@ -1,0 +1,7 @@
+<header>
+  <app-headercomponenet></app-headercomponenet>
+</header>
+<Main>
+  <app-usercomponent (getinput)="calculateInvestmentResults($event)"></app-usercomponent>
+</Main>
+<app-tablecomponent [results]="resultdata"></app-tablecomponent>
